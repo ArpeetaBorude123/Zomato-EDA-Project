@@ -38,4 +38,3 @@ Use code with caution.
 pip install pandas numpy matplotlib seaborn jupyter
 Use code with caution.
 3. Open zomato.ipynb in VS Code or Jupyter Notebook and run all cells.
-4. 
